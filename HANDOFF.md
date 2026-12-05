@@ -10,7 +10,7 @@ Explore the Canadian Algorithmic Impact Assessment (AIA) tool, run a mock assess
 
 ## Repository state
 
-- Branch `master`, working tree clean, in sync with `origin/master` at commit `add98be` when this note was written.
+- Branch `main` (renamed from `master` on 2026-12-05), working tree clean, in sync with `origin/main`. The `upstream` remote was removed; re-add it with `git remote add upstream https://github.com/canada-ca/aia-eia-js.git` if needed.
 - `origin` is a fork (`Axiom-Puzzleworks/aia-eia-js`). `upstream` is the Government of Canada project (`canada-ca/aia-eia-js`).
 - `axiom-verity/` holds Excel, Word and PDF derivatives of the questions and weightings (commit `00ae388`). This session did not touch them.
 - This session made no lasting changes to tracked files. Early edits to the `serve` and `build` scripts in `package.json` were reverted because they broke Node 16.

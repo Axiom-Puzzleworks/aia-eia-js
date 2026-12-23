@@ -59,6 +59,10 @@ Line to remove:
 
 Please note that we will not be removing the branding ourselves at this point but this may become more configurable as we break down the project in various components.
 
+## Where this is published
+
+Axiom Verity, an independent AI governance research lab, describes this tool and what it shows about impact assessment in practice: [Algorithmic Impact Assessment Tool](https://axiom-verity.com/projects/aia-eia-js).
+
 ## Getting Started
 
 See the [Wiki](../../wiki)
